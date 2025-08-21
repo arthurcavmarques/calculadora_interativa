@@ -1,0 +1,79 @@
+body{
+    background:linear-gradient(135deg, #7ba6ff, #b2a4ff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+    
+    
+}
+.Calculadora {
+    background: #0f0e17;
+    border-radius: 32px;
+    box-shadow: 0 8px 32px rgba(44, 34, 84, 0.3);
+    padding: 40px 24px;
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.botoes{
+   
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 10px;
+     width: 100%;
+   
+}
+button.botao {
+    background: #1b1931;
+    color: #c01f1f;
+    font-weight: bold;
+    border: none;
+    border-radius: 50%;
+    padding: 16px;
+    font-size: 1.3rem;
+    cursor: pointer;
+    border-color: #5c5591;
+    align-items: center;
+    
+}
+#display{
+    background: #232136;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 2rem;
+    text-align: right;
+    padding: 12px;
+    margin-bottom: 24px;
+    width: 100%;
+    box-sizing: border-box;
+    outline: none;
+}
+.botao1, .botao2, .botao3, .botao4, .botao5{
+   background: #c01f1f;
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    border-radius: 50%;
+    padding: 16px;
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+h5{
+    margin-top: 555px;
+    margin-left: 10px;
+}
+
+
+
+
+
+    
+    
+    
+
+

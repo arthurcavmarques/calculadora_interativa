@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <h5> by:Arthur Marques</h5>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Calculadora </title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="Calculadora">
+
+        <div id="expression" class="expression"></div>
+        <input type="text" id="display" disabled>
+        <div class="botoes">
+
+
+            <button class="botao" onclick="limparFuncao()">C</button>
+            <button class="botao" onclick="entreParenteses()">( )</button>
+            <button class="botao" onclick="addValor('%')">%</button>
+            <button class="botao1" onclick="addValor('/')">/</button>
+
+
+            <button class="botao" onclick="addValor('7')">7</button>
+            <button class="botao" onclick="addValor('8')">8</button>
+            <button class="botao" onclick="addValor('9')">9</button>
+            <button class="botao2" onclick="addValor('*')">X</button>
+
+
+            <button class="botao" onclick="addValor('4')">4</button>
+            <button class="botao" onclick="addValor('5')">5</button>
+            <button class="botao" onclick="addValor('6')">6</button>
+            <button class="botao3" onclick="addValor('-')">-</button>
+
+
+            <button class="botao" onclick="addValor('1')">1</button>
+            <button class="botao" onclick="addValor('2')">2</button>
+            <button class="botao" onclick="addValor('3')">3</button>
+            <button class="botao4" onclick="addValor('+')">+</button>
+
+
+            <button class="botao" onclick="invertSinal()">&plusmn;</button>
+            <button class="botao" onclick="addValor('0')">0</button>
+            <button class="botao" onclick="addValor('.')">.</button>
+            <button class="botao5" onclick="calcularResult()">=</button>
+
+
+
+        </div>
+
+
+
+    </div>
+
+
+
+</body>
+
+</html>
